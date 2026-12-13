@@ -29,7 +29,14 @@ clear; clc;
 cfg      = read_config();
 data_dir = fullfile(cfg.subjects_dir, 'all', 'unfiltered');
 csv_path  = cfg.combined_csv;
-pictures_dir = cfg.pic_regression;
+pictures_dir = fullfile(pwd, cfg.pic_regression);
+
+if ~exist(pictures_dir, 'dir')
+    mkdir(pictures_dir);
+else
+    delete(fullfile(pictures_dir, '*.png'));
+    fprintf('Cleared existing pictures in %s\n', pictures_dir);
+end
 
 IMG_H = 522;
 IMG_W = 171;
