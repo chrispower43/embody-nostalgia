@@ -1,0 +1,88 @@
+Participant id,Status,Time taken,Place of most time spent before turning 18,Age,Sex,Ethnicity simplified,Country of birth,Country of residence,Nationality,Language,Student status,Employment status
+6d4ffed91e64d12c63e29b47,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+300b9440f5d8e404f8265ee4,APPROVED,2146.0,Spain,33,Male,White,Spain,Spain,Spain,Spanish,Yes,Part-Time
+f13bb7f021d4c5397e0ce357,APPROVED,1805.0,Spain,32,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+3f8ea5917194d668df58578e,APPROVED,4395.0,Spain,30,Male,White,Spain,Spain,Spain,Spanish,No,Other
+a535d8751c629d798a7b0c2f,APPROVED,2044.0,Spain,26,Male,Mixed,Spain,Spain,Spain,Spanish,Yes,Unemployed (and job seeking)
+9e061189dbaca7613c38a73b,APPROVED,2213.0,Spain,37,Male,White,Spain,Spain,Spain,Spanish,No,Unemployed (and job seeking)
+8af1fc1964205acf15fa3ddf,APPROVED,5646.0,Spain,52,Male,White,Spain,Spain,Spain,Spanish,DATA_EXPIRED,DATA_EXPIRED
+b6554f8de4172682b44ce4e3,APPROVED,1855.0,Spain,30,Male,White,Spain,Spain,Spain,Spanish,Yes,Full-Time
+92ce740107c2f97392a22e3a,APPROVED,1620.0,Spain,32,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+d484c96191a3f81f56420440,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+f64b07b7d525847539eb526d,APPROVED,1474.0,Spain,43,Female,White,Spain,Spain,Spain,Spanish,No,Full-Time
+d5d3c9287b75b62ce5512e06,APPROVED,1851.0,Spain,24,Male,White,Spain,Spain,Spain,Spanish,Yes,Part-Time
+a422a2ede0d1adc79c477feb,APPROVED,2987.0,Spain,48,Male,White,Spain,Spain,Spain,Spanish,No,Other
+bb7aeee2f85cee22ec73faab,APPROVED,2251.0,Spain,31,Male,White,Spain,Spain,Spain,Spanish,No,Part-Time
+7ced0c94fad46dc244b66089,APPROVED,2832.0,Spain,35,Female,White,Spain,Spain,Spain,Spanish,No,Full-Time
+9f7a3b7f2cfc0e89415d7998,APPROVED,3190.0,Spain,33,Male,White,Spain,Spain,Spain,Spanish,Yes,Part-Time
+3d79020383eb749700548a32,APPROVED,2134.0,Spain,59,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+7a5132720e0167f6861d19d9,APPROVED,1627.0,Spain,32,Male,White,Spain,Spain,Spain,Spanish,Yes,Full-Time
+a29a2294a51c1515a020e698,APPROVED,2021.0,Spain,38,Male,White,Spain,Spain,Spain,Spanish,Yes,Full-Time
+cc4bc1975830d748a89bb91b,APPROVED,2186.0,Spain,35,Female,White,Spain,Spain,Spain,Spanish,No,Unemployed (and job seeking)
+29129efce9a5010f1b939f01,APPROVED,2291.0,Spain,25,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+661b406a50d46ea0c9a3425c,APPROVED,2164.0,Spain,23,Male,White,Spain,Spain,Spain,Spanish,Yes,Unemployed (and job seeking)
+1e30b65fcf17461286d66688,APPROVED,1950.0,Spain,42,Male,Mixed,Spain,Spain,Spain,Spanish,Yes,Part-Time
+17ec6762039a28189ec4e614,APPROVED,2111.0,Spain,25,Male,White,Spain,Spain,Spain,Spanish,Yes,Unemployed (and job seeking)
+35de24203ba300ef22d7f2d0,APPROVED,1881.0,Spain,33,Male,White,Spain,Spain,Spain,Spanish,Yes,Part-Time
+f67001d5ab726fc2970f0e38,APPROVED,1738.0,Spain,47,Female,White,Spain,Spain,Spain,Spanish,No,Part-Time
+1f0cd89c2be55d4e4b655a88,APPROVED,1761.0,Spain,53,Female,White,Spain,Spain,Spain,Spanish,Yes,Part-Time
+a2edf710165d0d3ef47ace63,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+b816f426e29b339e57916f41,APPROVED,2376.0,Spain,37,Male,White,Spain,Spain,Spain,Spanish,No,Part-Time
+01ac7277bc97f3d57186db97,APPROVED,3231.0,Spain,29,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+c5a146916b3d318026c9c8c6,APPROVED,1964.0,Spain,28,Male,White,Uruguay,Spain,Uruguay,Spanish,No,Full-Time
+bc989d039f9a77b35e82017b,APPROVED,2341.0,Spain,42,Female,White,Spain,Spain,Spain,Spanish,No,Part-Time
+b0fdc0b9280953777ade30f4,APPROVED,1945.0,Spain,32,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+ffe4240c244d133f60e74dd2,APPROVED,2059.0,Spain,51,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+8f3f0e229585a34d8f30b5d9,APPROVED,1272.0,Spain,27,Female,White,Spain,Spain,Spain,Spanish,No,"Not in paid work (e.g. homemaker', 'retired or disabled)"
+b814a411bfbfd029ceb5575d,APPROVED,2579.0,Spain,31,Male,Mixed,Spain,Spain,Spain,Spanish,No,Part-Time
+42253c7ba72f5aec97cd89ba,APPROVED,2181.0,Spain,26,Female,White,Spain,Spain,Spain,Spanish,No,Full-Time
+4f36a40c378303ac39ef03ef,APPROVED,4666.0,Spain,31,Female,White,Spain,Spain,Spain,Spanish,No,"Not in paid work (e.g. homemaker', 'retired or disabled)"
+2f1697c14448cf40cce1a558,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+c5ccb549ead900187810a89b,APPROVED,1294.0,Spain,41,Female,White,Spain,Spain,Spain,Spanish,No,Full-Time
+b30dc17b3d8dc3326cd84c70,APPROVED,1685.0,Spain,50,Male,White,Spain,Spain,Spain,Spanish,DATA_EXPIRED,DATA_EXPIRED
+deb39f3f0c57ce594bf9ad30,APPROVED,1935.0,Spain,22,Female,White,Spain,Spain,Spain,Spanish,No,Full-Time
+672a55f774cdfcb3c59e0613,APPROVED,1688.0,Spain,37,Male,White,Spain,Spain,Spain,Spanish,No,Part-Time
+98b91e09ed072504a0160c78,APPROVED,2122.0,Spain,40,Female,Mixed,Egypt,Spain,Spain,English,No,DATA_EXPIRED
+203d1ffea053fcbfe2d53d56,APPROVED,1710.0,Spain,52,Male,White,Spain,Spain,Spain,English,Yes,Full-Time
+0840b4cd024383fd43e5cb46,APPROVED,2380.0,Spain,31,Male,White,Spain,Spain,Spain,Spanish,No,Unemployed (and job seeking)
+ee00495ea7cf10b6a03cd02c,APPROVED,4176.0,Spain,31,Male,White,Spain,Spain,Spain,Spanish,No,Part-Time
+afa43dcbb871c52a6e4a0a0f,APPROVED,1848.0,Spain,45,Male,White,Spain,Spain,Spain,Spanish,No,Part-Time
+5f32de96a45d154d17dfc12c,APPROVED,2762.0,Spain,45,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+4c3012b37ff98f8b43a56903,APPROVED,1672.0,Spain,24,Female,White,Spain,Spain,Spain,Catalan,Yes,Part-Time
+d607136a8bbbae961555dd70,APPROVED,1919.0,Spain,24,Female,White,Spain,Spain,Spain,Spanish,Yes,Part-Time
+7c4bdd013af22b5883db58f6,APPROVED,1967.0,Spain,47,Male,White,Spain,Spain,Spain,Spanish,No,Unemployed (and job seeking)
+fba77e0f6d157191bc91f6cc,APPROVED,3110.0,Spain,28,Male,White,Spain,Spain,Spain,Spanish,Yes,Full-Time
+0718f7e551f2034ce8fbc564,APPROVED,1977.0,Spain,29,Female,White,Spain,Spain,Spain,Spanish,DATA_EXPIRED,DATA_EXPIRED
+e7fd8205624d2c99766982a6,APPROVED,4309.0,Spain,41,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+3eee484c0481d9ce292d1391,APPROVED,1972.0,Spain,27,Female,White,Spain,Spain,Spain,Spanish,Yes,Unemployed (and job seeking)
+4a8570733f24f8668470c8f0,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+e316a0e8a26cc33a536af493,APPROVED,1940.0,Spain,34,Male,White,Spain,Spain,Spain,Spanish,No,Part-Time
+3ae1425f181a33e9f519467f,APPROVED,1993.0,Spain,37,Female,White,Spain,Spain,Spain,Catalan,No,Unemployed (and job seeking)
+cf4a71a539a4b9b54cfa2153,APPROVED,1613.0,Spain,44,Female,White,Spain,Spain,Spain,Spanish,No,Full-Time
+d453237fd634358d1caeabe8,APPROVED,1997.0,Spain,38,Male,White,Spain,Spain,Spain,Spanish,Yes,Full-Time
+5671508d336bcae76aacebb5,APPROVED,1586.0,Spain,32,Male,Mixed,Spain,Spain,Spain,Spanish,Yes,Part-Time
+32bdd8d44552193b104d2a75,APPROVED,4687.0,Spain,48,Male,White,Spain,Spain,Spain,Spanish,No,"Not in paid work (e.g. homemaker', 'retired or disabled)"
+a01c6f8c34c594c30058b5ca,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+1fcb179a7b4c62883117aea9,APPROVED,1842.0,Spain,31,Male,White,Spain,Spain,Spain,Spanish,No,Unemployed (and job seeking)
+96d96fd89dcd9369445b6a7e,APPROVED,3989.0,Spain,25,Female,Asian,Pakistan,Spain,Spain,English,Yes,Full-Time
+580dc7ed053f92f6030ad6a9,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+a5c8ed01b25b5c581c8612bf,APPROVED,1386.0,Spain,48,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+729c9536ec9252fec7f9654f,APPROVED,1964.0,Spain,37,Female,White,Spain,Spain,Spain,Catalan,DATA_EXPIRED,Full-Time
+2beb4d3e08df3b04e691e4e4,APPROVED,1764.0,Spain,39,Male,White,Spain,Spain,Spain,Catalan,No,Part-Time
+3a783224564b44ccd659bc17,APPROVED,1438.0,Spain,25,Male,White,Spain,Spain,Spain,Spanish,Yes,Full-Time
+196ab7d499e1ae6393014bb4,APPROVED,1745.0,Spain,25,Male,White,Spain,Spain,Spain,Spanish,DATA_EXPIRED,DATA_EXPIRED
+59932bed2c67b237bbf00284,APPROVED,1627.0,Spain,25,Male,White,Spain,Spain,Spain,Spanish,Yes,Unemployed (and job seeking)
+028cfccb10b49a00ccc4edda,APPROVED,3612.0,Spain,25,Male,White,Spain,Spain,Spain,Spanish,Yes,DATA_EXPIRED
+3eac8ca0c321f6b17db6e1da,APPROVED,1717.0,Spain,36,Male,White,Spain,Spain,Spain,Spanish,Yes,"Not in paid work (e.g. homemaker', 'retired or disabled)"
+e8be876faa61489f53a00d0e,APPROVED,1492.0,Spain,21,Female,Asian,Spain,Spain,DATA_EXPIRED,Spanish,Yes,Unemployed (and job seeking)
+cdabae4810503cb580c006f9,APPROVED,1650.0,Spain,54,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+6950b609cbf2515ad45bbb90,APPROVED,1742.0,Spain,44,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+a704b973698872b985843bea,APPROVED,4142.0,Spain,38,Male,White,Spain,Spain,Spain,Spanish,Yes,Full-Time
+eeeb297f6314f3065713aca5,APPROVED,3822.0,Spain,52,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+8a38ea4059f53df02370143f,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+d8bb51b118ca6a68f6a3a613,APPROVED,1979.0,Spain,43,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+37c2e67f4159887e089cac0b,APPROVED,1855.0,Spain,31,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+08693640e27a6ce528c2d9db,APPROVED,2674.0,Spain,37,Female,White,Spain,Spain,Spain,Spanish,No,Full-Time
+76617f66d6aac97a0cf1ea90,APPROVED,2872.0,Spain,28,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+046fe6c108274a388c81f1a2,APPROVED,1980.0,Spain,55,Male,White,Spain,Spain,Spain,Spanish,No,Full-Time
+13fe18e4fcf57dc189e05ac0,APPROVED,1238.0,Spain,34,Female,White,Spain,Spain,Spain,Spanish,No,Full-Time

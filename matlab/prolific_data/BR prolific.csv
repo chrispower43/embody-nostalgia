@@ -1,0 +1,97 @@
+Participant id,Status,Time taken,Place of most time spent before turning 18,Age,Sex,Ethnicity simplified,Country of birth,Country of residence,Nationality,Language,Student status,Employment status
+d351fa4502c97148f8b88eff,APPROVED,1834.0,Brazil,29,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+1a204c525926b6c78e3c77f6,APPROVED,1883.0,Brazil,51,Female,White,Brazil,Brazil,Brazil,Portuguese,No,Other
+86b9c154318ba34e3d7feda6,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+98613584351e187c15c95284,APPROVED,3390.0,Brazil,48,Female,Black,Brazil,Brazil,Brazil,Portuguese,DATA_EXPIRED,DATA_EXPIRED
+e26fb67ceab2a3356842ed25,APPROVED,5969.0,Brazil,33,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+be2515a1ce5782ba77940391,APPROVED,5525.0,Brazil,31,Female,Mixed,Brazil,Brazil,Brazil,Portuguese,No,Other
+3f4ffbbffb055eedbeeddee2,APPROVED,1826.0,Brazil,30,Male,White,Brazil,Brazil,Brazil,Portuguese,Yes,Full-Time
+a66352b2725e1e684ac39ebb,APPROVED,2188.0,Brazil,38,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Part-Time
+44af28455f7e7a9649c15f97,APPROVED,1953.0,Brazil,26,Female,White,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+48d536a3e6c536081fdefaef,APPROVED,2513.0,Brazil,23,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,Yes,Part-Time
+501f20b49ad654a804482ec0,APPROVED,3042.0,Brazil,29,Female,White,Brazil,Brazil,Brazil,Portuguese,No,Part-Time
+68139fe719eb844b293f4765,APPROVED,2078.0,Brazil,41,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+0fe4ac954d480c4b94fa404c,APPROVED,4716.0,Brazil,26,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+f9cadab0c38589b6bf6fa879,APPROVED,1952.0,Brazil,32,Male,White,Brazil,Brazil,Brazil,Portuguese,Yes,Part-Time
+762d1228d14fdd513eac9601,APPROVED,3760.0,Brazil,28,Male,Mixed,Brazil,Brazil,Brazil,English,Yes,Part-Time
+a396a363c85bd9571b4361ad,APPROVED,2429.0,Brazil,25,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,No,Unemployed (and job seeking)
+ee575b3432a1e0bf99befc14,APPROVED,1634.0,Brazil,28,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+4e621d3906a7d5806f2b2208,APPROVED,2343.0,Brazil,53,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,Yes,Part-Time
+fbb916348ede560458c46864,APPROVED,2346.0,Brazil,58,Female,Asian,Brazil,Brazil,Brazil,Portuguese,Yes,Part-Time
+650b160cbd1b18acbf60e758,APPROVED,3233.0,Brazil,29,Male,White,Brazil,Brazil,Brazil,Portuguese,Yes,Part-Time
+c03a5deb5ab3edfa622c31bd,APPROVED,2536.0,Brazil,53,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Other
+bfdb8fa8e620a2d527c29ba3,APPROVED,3639.0,Brazil,57,Male,Asian,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+5235440e9b1dc22afdc27833,APPROVED,2688.0,Brazil,54,Female,White,Brazil,Brazil,Brazil,Portuguese,No,Part-Time
+bd8668b78c324246bbfd4672,APPROVED,3170.0,Brazil,25,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,Yes,DATA_EXPIRED
+c77b9f8b9ddd2ca219214b18,APPROVED,2596.0,Brazil,24,Male,White,Brazil,Brazil,DATA_EXPIRED,Portuguese,No,Unemployed (and job seeking)
+4a2e476fc8e1e043eca1973b,TIMED-OUT,2601635.0,Brazil,32,Female,White,Brazil,Brazil,Brazil,Portuguese,Yes,Part-Time
+6c2ccea627c2444d61f41e37,APPROVED,1988.0,Brazil,25,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Part-Time
+4a851b8bb3eadc266e0d0a40,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+d914615eed1262de51422ab6,APPROVED,2233.0,Brazil,27,Male,White,Brazil,Brazil,Brazil,Portuguese,DATA_EXPIRED,Full-Time
+4c60488bb34c23db4112bc7a,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+be65b10676d279e75951d69e,APPROVED,2117.0,Brazil,33,Male,White,Brazil,Brazil,Brazil,Portuguese,Yes,Unemployed (and job seeking)
+d7843b40c982582c1b55ec5d,APPROVED,2639.0,Brazil,35,Female,Mixed,Brazil,Brazil,Brazil,Portuguese,Yes,Other
+f895cb2923104e254164b939,APPROVED,3575.0,Brazil,59,Female,White,Brazil,Brazil,Brazil,Portuguese,Yes,Full-Time
+3df2a938a8208d7f6b8e45dc,APPROVED,2204.0,Brazil,55,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+cc681f08688d1acf24fe71a4,APPROVED,2751.0,Brazil,61,Male,Black,Brazil,Brazil,Brazil,Portuguese,Yes,Due to start a new job within the next month
+94e4cdbafe7f6865eb6d0036,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+8cde5827800026d9f82218c8,APPROVED,2358.0,Brazil,57,Male,White,Brazil,Brazil,Brazil,Portuguese,Yes,Part-Time
+26d7c56c908f021e91be72ab,APPROVED,2190.0,Brazil,32,Female,White,Brazil,Brazil,Brazil,Portuguese,Yes,Unemployed (and job seeking)
+077ccfbd64c23c207a168e5e,APPROVED,1346.0,Brazil,30,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,Yes,Full-Time
+5de11bf691b06ebffc920cd6,APPROVED,2287.0,Brazil,26,Female,White,Brazil,Brazil,Brazil,Portuguese,No,Part-Time
+26709bd4f7b73b15f5a0726a,APPROVED,2653.0,Brazil,38,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Part-Time
+34f2f35dfca15fc198d86196,APPROVED,4043.0,Brazil,38,Male,White,Brazil,Brazil,Brazil,Portuguese,Yes,Full-Time
+a76c13080c6c2f9037569fb5,APPROVED,3174.0,Brazil,32,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,No,Part-Time
+8bff4652578cce7f6079fbda,APPROVED,1782.0,Brazil,24,Female,White,Brazil,Brazil,Brazil,Portuguese,DATA_EXPIRED,DATA_EXPIRED
+3c1f1142bb38cd6fea38db20,APPROVED,1801.0,Brazil,38,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,Yes,Part-Time
+a94a03f2befb003dabd64923,APPROVED,2222.0,Brazil,56,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+3b5a36e2a85840dfa9948ab8,APPROVED,2880.0,Brazil,21,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,Yes,"Not in paid work (e.g. homemaker', 'retired or disabled)"
+da40c58235712ba3ec3ab575,APPROVED,2315.0,Brazil,30,Male,Other,Brazil,Brazil,Brazil,Portuguese,No,Unemployed (and job seeking)
+4ea318dec2acabeea14a3134,APPROVED,2660.0,Brazil,43,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+d15254d4f315b0ee9121f995,APPROVED,2102.0,Brazil,39,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+f2012059c7387c9b7ea64269,APPROVED,1836.0,Brazil,53,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Part-Time
+72adada60e73093a52c4d515,APPROVED,5705.0,Brazil,24,Male,White,Brazil,Brazil,Brazil,Portuguese,Yes,Full-Time
+24c598227a9c28205a15440c,APPROVED,2957.0,Brazil,58,Female,Mixed,Brazil,Brazil,Brazil,Portuguese,Yes,Part-Time
+33a4354ef03b356b3ca10e5c,APPROVED,4333.0,Brazil,36,Female,White,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+99cb2b2e009cc6bcea11cff3,REJECTED,2421.0,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+4b1cc6706f0396300e75122e,APPROVED,3174.0,Brazil,34,Female,White,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+90fd9104b474a3a2cc629d7e,APPROVED,2148.0,Brazil,29,Male,Asian,Brazil,Brazil,Brazil,Portuguese,DATA_EXPIRED,DATA_EXPIRED
+4d8267e0f65f9375058299bf,APPROVED,2769.0,Brazil,46,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+259918c6b1ee60b6e2609098,APPROVED,3377.0,Brazil,52,Female,White,Brazil,Brazil,Brazil,Portuguese,No,Other
+f6c4d05c93e514af5c863f74,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+d34796ea536d476b4f17cbea,APPROVED,2608.0,Brazil,27,Female,Mixed,Brazil,Brazil,Brazil,Portuguese,DATA_EXPIRED,DATA_EXPIRED
+2f0009b47101e8860dd59a35,APPROVED,2868.0,Brazil,42,Female,Mixed,Brazil,Brazil,Brazil,Portuguese,No,Unemployed (and job seeking)
+c4324cebc17725051f4f058a,APPROVED,2657.0,Brazil,55,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Part-Time
+ed5d69f2c9c929143bc01717,APPROVED,2278.0,Brazil,49,Female,White,Brazil,Brazil,Brazil,Portuguese,No,DATA_EXPIRED
+03219d7066b2bdb2e2a2b3e8,APPROVED,2683.0,Brazil,32,Female,Mixed,Brazil,Brazil,Brazil,Portuguese,DATA_EXPIRED,DATA_EXPIRED
+a024b2aa306cb05a3aeb7bf9,APPROVED,2272.0,Brazil,41,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,Yes,Full-Time
+0b6933b54179bacb07048a0e,APPROVED,2109.0,Brazil,19,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,Yes,Part-Time
+5a95d105dd1a04e3962c48ed,APPROVED,2140.0,Brazil,54,Female,Mixed,Brazil,Brazil,Brazil,Portuguese,No,"Not in paid work (e.g. homemaker', 'retired or disabled)"
+dc2ee5715d85daaed10531ca,APPROVED,2791.0,Brazil,43,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Other
+f6d2d2c3a0342e7cb3d9a1df,APPROVED,2604.0,Brazil,64,Female,White,Brazil,Brazil,Brazil,Portuguese,No,"Not in paid work (e.g. homemaker', 'retired or disabled)"
+a86e86c9e76b6ef6f0156f47,APPROVED,2508.0,Brazil,53,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Part-Time
+29e6bb4b8133ec9695691a11,APPROVED,1860.0,Brazil,24,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,No,Unemployed (and job seeking)
+7733e15bd584478fd51c87ba,APPROVED,4057.0,Brazil,32,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,No,Unemployed (and job seeking)
+86a061159b4ccc6b153ef873,APPROVED,2295.0,Brazil,26,Female,White,Brazil,Brazil,Brazil,Portuguese,DATA_EXPIRED,Full-Time
+63a66661a039244bf4411537,APPROVED,2514.0,Brazil,36,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+ef3146524d09a323f69b33d9,APPROVED,1937.0,Brazil,30,Male,White,Brazil,Brazil,Brazil,Portuguese,Yes,Other
+fdefc47495b219f6ecc8bd21,APPROVED,2467.0,Brazil,33,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,No,Other
+649e3a3fe23ab26102978a87,APPROVED,2704.0,Brazil,44,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Part-Time
+e9ba9428177080b3d5eaf02d,APPROVED,3803.0,Brazil,42,Female,Mixed,Brazil,Brazil,Brazil,Portuguese,No,Part-Time
+c00e15f62b929beaa7dc2f16,APPROVED,1750.0,Brazil,22,Female,Mixed,Brazil,Brazil,Brazil,Portuguese,Yes,Unemployed (and job seeking)
+80104f0aede2df834349fca4,APPROVED,1896.0,Brazil,32,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+76a8b0e3c87bd8ef0fbfbc8b,APPROVED,1728.0,Brazil,22,Male,White,Brazil,Brazil,Brazil,Portuguese,Yes,Unemployed (and job seeking)
+18e4220e53dbdd79b4a529c4,APPROVED,3478.0,Brazil,37,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,No,Unemployed (and job seeking)
+1927b702661b8cdeb0453bdb,APPROVED,2010.0,Brazil,29,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Part-Time
+b6d95a950251e675180f20d0,APPROVED,1543.0,Brazil,24,Female,Mixed,Brazil,Brazil,Brazil,Portuguese,Yes,Part-Time
+af7ac71f019ce472d89de053,APPROVED,2327.0,Brazil,58,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+2f454307576e3533acee6e28,APPROVED,3649.0,Brazil,46,Female,Mixed,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+14ee129d5783d5209da1d562,APPROVED,2156.0,Brazil,66,Female,White,Brazil,Brazil,Netherlands,Dutch,No,DATA_EXPIRED
+7edca7e51c354a31bc9906fa,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+8f39dcceee949bc54d827231,APPROVED,2669.0,Brazil,38,Male,White,Brazil,Brazil,Brazil,Portuguese,No,Unemployed (and job seeking)
+8999b820ba12504ce14541e6,APPROVED,2721.0,Brazil,24,Female,Mixed,Brazil,Brazil,Brazil,Portuguese,Yes,Unemployed (and job seeking)
+9ae2066fc01e06738925b3b5,APPROVED,2893.0,Brazil,31,Female,White,Brazil,Brazil,Brazil,Portuguese,No,Other
+26862500c1c98eb4f18f79b0,APPROVED,2601.0,Brazil,22,Male,White,Brazil,Brazil,Brazil,Portuguese,Yes,Other
+243d5fbff404a72d57a52798,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+a014fefea6a2a96474c16289,APPROVED,2641.0,Brazil,31,Female,Black,Brazil,Brazil,Brazil,Portuguese,No,Full-Time
+a18efb77aa56f5d7ae395e78,APPROVED,2325.0,Brazil,44,Male,Mixed,Brazil,Brazil,Brazil,Portuguese,Yes,Full-Time
