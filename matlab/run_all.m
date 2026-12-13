@@ -11,6 +11,8 @@ preprocessing
 pyrunfile("python_scripts/analyse_ratings.py")
 pyrunfile("python_scripts/generate_demographics.py")
 pyrunfile("python_scripts/generate_completion_time_stats.py")
+pyrunfile("python_scripts/analyse_individual_differences.py")
+
 zero_ttest
 nostalgia_over_control_ttest
 control_over_nostalgia_ttest %reported in supplements
