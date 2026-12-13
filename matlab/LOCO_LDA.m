@@ -1,5 +1,6 @@
 %% PCA followed by LDA: Leave-One-Country-Out (LOCO)
 clear; close all;
+diary off;
 
 diary_folder = 'LDA';
 diary_file = fullfile(diary_folder, 'LOCO_results.txt');
