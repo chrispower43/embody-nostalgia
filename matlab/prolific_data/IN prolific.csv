@@ -1,0 +1,95 @@
+Participant id,Status,Time taken,Place of most time spent before turning 18,Age,Sex,Ethnicity simplified,Country of birth,Country of residence,Nationality,Language,Student status,Employment status
+49349677b7ca714e59a138ee,APPROVED,3745.0,India,47,Female,Asian,India,India,India,Hindi,No,Part-Time
+6d7f89ed63e634a5f8f05a8f,APPROVED,4300.0,India,62,Male,Asian,India,India,India,Tamil,No,"Not in paid work (e.g. homemaker', 'retired or disabled)"
+bf139695e860e5eb8336f013,APPROVED,3986.0,India,27,Male,Asian,India,India,India,Hindi,No,Part-Time
+c610029c9f4d76df45b73a81,APPROVED,1597.0,India,24,Male,Asian,India,India,India,Hindi,Yes,Part-Time
+15f8b7190e844f65a7ed7dc3,APPROVED,6323.0,India,46,Male,Asian,India,India,India,English,No,Part-Time
+987773ceb96925830d9ca4f8,APPROVED,4071.0,India,47,Male,Asian,India,India,India,English,No,Full-Time
+442eb95327df2a18b24c5f6c,APPROVED,2526.0,India,28,Male,Asian,India,India,India,Tamil,No,Part-Time
+5fb27e8317d7c7a2c84be66a,APPROVED,4437.0,India,43,Male,Asian,India,India,India,English,No,Full-Time
+51b1c245c570b1e5348e448c,APPROVED,2511.0,India,20,Male,Asian,India,India,India,English,Yes,Full-Time
+5dfe5aa823eff38467438640,APPROVED,3497.0,India,29,Female,Asian,India,India,India,Hindi,Yes,Full-Time
+864bd08635fee3d1e0db391a,APPROVED,2854.0,India,21,Male,Asian,India,India,India,English,Yes,Part-Time
+d061ef7351a36f95470358d2,APPROVED,3359.0,India,24,Male,Asian,India,India,India,English,No,Part-Time
+3fa8c18e49af73afaf593593,APPROVED,2532.0,India,44,Female,Asian,India,India,India,English,No,DATA_EXPIRED
+5236f76f078bb88549850ae7,APPROVED,3217.0,India,23,Female,Asian,India,India,India,English,Yes,Unemployed (and job seeking)
+95d08ec48fe30a4ad18b18f9,APPROVED,2905.0,India,30,Male,Asian,India,India,India,Hindi,No,Full-Time
+6851bf0d13576271a01a0921,APPROVED,6055.0,India,35,Female,Asian,India,India,India,English,Yes,Full-Time
+40a2577b813248ed70f068a3,APPROVED,4545.0,India,32,Male,Asian,India,India,India,Hindi,No,Full-Time
+1a83500f4417ce3d89780d2c,APPROVED,2376.0,India,18,Male,Asian,India,India,India,English,Yes,Part-Time
+b1d790364805f681db3c9a19,APPROVED,3065.0,India,31,Male,Asian,India,India,India,Hindi,DATA_EXPIRED,DATA_EXPIRED
+92a82478379852fdd3ec0713,APPROVED,2337.0,India,23,Female,Asian,India,India,India,Malayalam,No,Full-Time
+85dcdf9a06fdcb536d3cedd9,APPROVED,2881.0,India,31,Male,Asian,India,India,India,Hindi,No,Full-Time
+653577dc732112b33a01323b,APPROVED,6699.0,India,34,Male,Asian,India,India,India,Hindi,No,Part-Time
+7922ee394ad85ff38074b94c,APPROVED,3604.0,India,56,Male,Asian,India,India,India,Hindi,Yes,Unemployed (and job seeking)
+e1edc13c9cbeb4b14af5141f,APPROVED,7981.0,India,27,Male,Asian,India,India,India,English,No,Full-Time
+f40b50a65fdb54ca95fae22a,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+85ab9187506c6bad5b09013f,APPROVED,2777.0,India,49,Male,Asian,India,India,India,English,No,Full-Time
+e45b159799009e0505d6e25f,APPROVED,2667.0,India,35,Male,Asian,India,India,India,Hindi,No,Unemployed (and job seeking)
+f997ac6d59047bbab33e0d45,APPROVED,2982.0,India,21,Male,Asian,India,India,India,English,Yes,Part-Time
+cbd637d3e8e39234e3d0f32a,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+da41c05c9ae6b28d3a34b98c,APPROVED,1913.0,India,28,Male,Asian,India,India,India,English,No,Full-Time
+ab0e1edf64d94758cbfb5637,APPROVED,3819.0,India,27,Male,Asian,India,India,India,English,No,DATA_EXPIRED
+aef9f7cb9c33c3fc4c5ca3ca,APPROVED,3468.0,India,28,Male,Asian,India,India,India,Hindi,No,Part-Time
+76aec2b02f187d3c6227be2a,APPROVED,2993.0,India,38,Female,Asian,India,India,India,Punjabi,No,Part-Time
+f8070ade7913bbe1086fce7f,APPROVED,3917.0,India,27,Female,Asian,India,India,India,Tamil,Yes,Full-Time
+ebbdb7886cc800c4ae4dc4b7,REJECTED,2347.0,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+4b91ff6f3252acbd420f30d1,APPROVED,3268.0,India,25,Male,Asian,India,India,India,Hindi,No,Full-Time
+cc93ed8f8507b100bd312015,APPROVED,2545.0,India,19,Female,Asian,India,India,India,Hindi,Yes,Other
+372eafd0ebe65efd16af279f,APPROVED,6548.0,India,24,Male,Asian,India,India,India,English,No,Full-Time
+accfd82146a4fca42a1a8e6c,APPROVED,3668.0,India,44,Female,Asian,India,India,India,Hindi,Yes,Part-Time
+8a059312af37571c6164103f,APPROVED,2350.0,India,30,Female,Asian,India,India,India,English,No,Full-Time
+0be984c46dd38a5037d161af,APPROVED,3089.0,India,27,Male,Asian,India,India,India,Hindi,Yes,Full-Time
+0faa89521c287e00237531c7,APPROVED,3117.0,India,31,Female,Asian,India,India,India,Tamil,No,Full-Time
+b8e2f108bb99cb31e3d3e273,APPROVED,2674.0,India,33,Male,Asian,India,India,India,English,No,Full-Time
+5421b9ead73bacd6bd29cfca,APPROVED,2602.0,India,25,Male,Asian,India,India,India,Hindi,No,Full-Time
+70d78323a3842c2f4d814dcd,APPROVED,3203.0,India,43,Male,Asian,India,India,India,Hindi,No,Full-Time
+e24a0fea9911cf3e98336e8b,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+1d5ee2be3fd6cf87db83c0b2,APPROVED,2284.0,India,33,Female,Other,India,India,India,Hindi,No,Part-Time
+27979af69f5c65d39e6c2f9e,TIMED-OUT,2604701.0,India,34,Male,Asian,India,India,India,English,No,Full-Time
+7ad012a0b4bfc8d0966fc36b,APPROVED,2666.0,India,19,Male,Asian,India,India,India,English,Yes,Part-Time
+5604526437aecebed7f15b2b,APPROVED,2098.0,India,20,Male,Asian,India,India,India,English,DATA_EXPIRED,Full-Time
+23234d7db75b4dce4b4cef49,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+80387c886c695fd201e7f9ab,APPROVED,2223.0,India,20,Female,Asian,India,India,India,Hindi,Yes,Other
+73b3f3abceee5cee0a6559b4,APPROVED,2984.0,India,31,Male,Asian,India,India,India,English,DATA_EXPIRED,Full-Time
+474b12a908cc5ad2bcb3d1a4,APPROVED,2643.0,India,30,Female,Asian,India,India,India,Telugu,DATA_EXPIRED,DATA_EXPIRED
+be4f27837cce7a8584908e67,APPROVED,3943.0,India,23,Male,Asian,India,India,India,English,No,Due to start a new job within the next month
+fadee619c8cd5d5faf4d482a,APPROVED,2908.0,India,31,Male,Asian,India,India,India,English,No,Full-Time
+9b0e83672b06c6220837567d,APPROVED,4185.0,India,35,Female,Asian,India,India,India,English,No,Full-Time
+612e76a8776cef006dfb8e20,APPROVED,4270.0,India,32,Male,Asian,India,India,India,Hindi,No,Full-Time
+aaa664f5a8c72742f813953b,APPROVED,3059.0,India,22,Male,Other,India,India,India,Hindi,DATA_EXPIRED,Unemployed (and job seeking)
+735b27b4ae829db8ff0e514e,APPROVED,3602.0,India,27,Male,Asian,India,India,India,Hindi,Yes,Part-Time
+9d6fca34eb7dccb1c1599309,APPROVED,3372.0,India,39,Female,Asian,India,India,India,Malayalam,No,Full-Time
+8f921e42b73ae45d234b5f1b,APPROVED,4023.0,India,45,Male,Asian,India,India,India,Tamil,DATA_EXPIRED,DATA_EXPIRED
+f89a836e17c54462ad542abc,APPROVED,4012.0,India,26,Male,Asian,India,India,India,Hindi,No,Full-Time
+4b0761173ec20335c451760f,APPROVED,3720.0,India,28,Female,Asian,India,India,India,Hindi,No,Unemployed (and job seeking)
+ab9f7c1c9fcffd7576a2ef7e,APPROVED,2415.0,India,40,Female,Asian,India,India,India,Hindi,No,Part-Time
+6ce46e3587a7148b0c8f8ca3,APPROVED,1932.0,India,21,Male,Asian,India,India,India,Hindi,No,Part-Time
+9fe1c357524371aa64076eda,APPROVED,4849.0,India,41,Male,Asian,India,India,India,Tamil,No,Part-Time
+bb720a7d0682e4eddd924a78,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+52a8a6f4e757a79b3524b55d,APPROVED,2229.0,India,46,Male,Asian,India,India,India,English,No,Full-Time
+cc52422d682ea38689239168,APPROVED,2716.0,India,22,Female,Asian,India,India,India,English,No,Full-Time
+7b7fb3969059e44368b87b16,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+62e646468a9c3d5730717ade,APPROVED,3314.0,India,22,Female,Asian,India,India,India,Bengali,Yes,Part-Time
+eb17ea7fd60e61a0062d0be8,APPROVED,2743.0,India,21,Female,Asian,India,India,India,Telugu,Yes,Unemployed (and job seeking)
+42ef7d7fdf799a3dacfe71c3,APPROVED,1723.0,India,18,Male,Asian,India,India,India,English,Yes,Other
+9fac225de9cfecf55a6a4e16,APPROVED,3181.0,India,46,Male,Asian,India,India,India,English,No,Full-Time
+4f30b360d87aa1a44a66ff45,APPROVED,3731.0,India,37,Male,Asian,India,India,India,English,No,Part-Time
+95eb552351e8475c309a5b9e,APPROVED,2369.0,India,36,Male,Asian,India,India,India,Other,Yes,Full-Time
+63b43aa515205a435e55a9f1,APPROVED,5411.0,India,52,Male,Asian,India,India,India,Malayalam,No,Part-Time
+3cc684aae91add179458e68b,APPROVED,1937.0,India,54,Male,Asian,India,India,India,Hindi,No,Full-Time
+019f0ba9159cf046293ddc40,APPROVED,4683.0,India,23,Female,Asian,India,India,India,English,Yes,Unemployed (and job seeking)
+1007457728762eea629ba768,APPROVED,3543.0,India,30,Male,Asian,India,India,India,Hindi,No,Unemployed (and job seeking)
+60ac60c97afdbc02453dd088,APPROVED,3502.0,India,28,Female,Asian,India,India,India,Telugu,No,Part-Time
+6a5b26ada4a1be67892b8800,APPROVED,3355.0,India,21,Male,Asian,India,India,India,English,DATA_EXPIRED,DATA_EXPIRED
+94b496215834c52c09d9856a,RETURNED,,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED,CONSENT_REVOKED
+e027e944aaaefb550826d2e8,APPROVED,4259.0,India,22,Male,Asian,India,India,India,English,Yes,Part-Time
+7051004214a314cd58c1bec1,APPROVED,2422.0,India,27,Male,Asian,India,India,India,Hindi,No,Other
+53a51d68a61ee463a9925a6d,APPROVED,2904.0,India,23,Male,Asian,India,India,India,Hindi,Yes,Unemployed (and job seeking)
+0aa835ad986ca5e36d0442d0,APPROVED,2324.0,India,20,Male,Asian,India,India,India,Hindi,Yes,Part-Time
+3f8999db1596a46a4ad45052,APPROVED,3259.0,India,40,Male,Asian,India,India,India,Hindi,No,Full-Time
+808444b19769cf0a6fc8b983,APPROVED,2532.0,India,29,Male,Asian,India,India,India,English,Yes,Part-Time
+9ae136fcf00d8199df9eff87,APPROVED,5767.0,India,28,Female,Asian,India,India,India,Telugu,DATA_EXPIRED,Full-Time
+8e86df187df86447aa3f77fa,APPROVED,2072.0,India,25,Male,Asian,India,India,India,Hindi,Yes,Full-Time
+1d64b63629a8960117f4b8d7,APPROVED,3893.0,India,26,Male,Asian,India,India,India,English,Yes,Due to start a new job within the next month
+c13ba42bcdfd1eef4da991cf,APPROVED,6841.0,India,20,Male,Asian,India,India,India,Hindi,Yes,Other
