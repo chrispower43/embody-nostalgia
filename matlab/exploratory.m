@@ -27,7 +27,7 @@ clear; clc;
 cfg      = read_config();
 data_dir = fullfile(cfg.subjects_dir, 'all', 'unfiltered');
 csv_path  = cfg.combined_csv;
-pictures_dir = fullfile(cfg.exploratory);
+pictures_dir = fullfile(pwd, cfg.exploratory);
 
 IMG_H = 522;
 IMG_W = 171;
